@@ -1,0 +1,97 @@
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.stepContent {
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.welcomeText {
+  line-height: 1.5;
+  font-size: 11px;
+}
+
+.presetRow {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.presetRow button {
+  font-size: 11px;
+  min-width: 55px;
+}
+
+.presetRow button.active {
+  font-weight: bold;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.allocationBar {
+  height: 20px;
+  display: flex;
+  border: 2px inset;
+  margin-top: 4px;
+}
+
+.allocationPool {
+  background: #000080;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.allocationRaydium {
+  background: #008080;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.reviewTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.reviewTable td {
+  padding: 3px 6px;
+  border-bottom: 1px solid #c0c0c0;
+}
+
+.reviewTable td:first-child {
+  font-weight: bold;
+  color: #808080;
+  width: 130px;
+}
+
+.sideImage {
+  color: #fff;
+  font-size: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding-top: 20px;
+}
+
+.sideImageText {
+  font-size: 11px;
+  text-align: center;
+  color: #c0c0c0;
+}
+
+.fieldLabel {
+  font-size: 11px;
+  color: #808080;
+  margin-bottom: 2px;
+}

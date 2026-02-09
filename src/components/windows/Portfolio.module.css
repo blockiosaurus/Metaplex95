@@ -1,0 +1,70 @@
+.container {
+  display: flex;
+  height: 100%;
+  font-size: 11px;
+}
+
+.treePanel {
+  width: 30%;
+  min-width: 150px;
+  border-right: 2px inset;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.detailPanel {
+  flex: 1;
+  padding: 8px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.connectMessage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #808080;
+  font-size: 12px;
+  text-align: center;
+  padding: 20px;
+}
+
+.categoryHeader {
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #c0c0c0;
+  padding-bottom: 4px;
+}
+
+.tokenItem {
+  border: 2px inset;
+  padding: 6px 8px;
+  background: #fff;
+  margin-bottom: 4px;
+}
+
+.tokenItem .name {
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.tokenItem .detail {
+  font-size: 10px;
+  color: #808080;
+  margin-top: 2px;
+}
+
+.emptyCategory {
+  color: #808080;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+.statusDepositing { color: #008000; }
+.statusClaiming { color: #000080; }
+.statusGraduated { color: #808000; }
+.statusEnded { color: #808080; }

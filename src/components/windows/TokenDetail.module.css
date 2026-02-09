@@ -1,0 +1,110 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 8px;
+  gap: 8px;
+  font-size: 11px;
+  overflow-y: auto;
+}
+
+.header {
+  text-align: center;
+  padding-bottom: 4px;
+}
+
+.header h3 {
+  font-size: 14px;
+  margin: 0 0 2px 0;
+}
+
+.header .mintAddress {
+  font-size: 10px;
+  color: #808080;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.statBox {
+  border: 2px inset;
+  padding: 4px 8px;
+  background: #fff;
+}
+
+.statBox .label {
+  font-size: 10px;
+  color: #808080;
+  margin-bottom: 2px;
+}
+
+.statBox .value {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.progressSection {
+  padding: 4px 0;
+}
+
+.progressLabel {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #808080;
+}
+
+.actionSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.depositRow {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.depositRow input {
+  flex: 1;
+  font-size: 11px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 6px;
+}
+
+.buttonRow button {
+  flex: 1;
+  font-size: 11px;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 1px 6px;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.depositing { color: #008000; }
+.claiming { color: #000080; }
+.graduated { color: #808000; }
+.ended { color: #808080; }
+.failed { color: #800000; }
+
+.notFound {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #808080;
+  font-size: 12px;
+}
