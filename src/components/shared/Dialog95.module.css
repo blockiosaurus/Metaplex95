@@ -1,0 +1,24 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.3);
+}
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}

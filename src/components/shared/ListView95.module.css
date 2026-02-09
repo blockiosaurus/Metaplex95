@@ -1,0 +1,6 @@
+.container { border: 2px inset; background: white; overflow: auto; flex: 1; }
+.table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.table th { background: #c0c0c0; border: 1px solid; border-color: #fff #808080 #808080 #fff; padding: 2px 6px; text-align: left; position: sticky; top: 0; user-select: none; font-weight: normal; }
+.table td { padding: 1px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.table tbody tr:hover { background: #000080; color: #fff; cursor: pointer; }
+.selected { background: #000080 !important; color: #fff !important; }

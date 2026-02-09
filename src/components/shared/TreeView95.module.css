@@ -1,0 +1,4 @@
+.item { display: flex; align-items: center; gap: 4px; padding: 1px 4px; cursor: pointer; user-select: none; }
+.item:hover { background: #000080; color: #fff; }
+.selected { background: #000080 !important; color: #fff !important; }
+.toggle { flex-shrink: 0; font-size: 14px; }
