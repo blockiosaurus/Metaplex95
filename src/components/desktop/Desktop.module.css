@@ -1,0 +1,17 @@
+.desktop {
+  position: fixed;
+  inset: 0;
+  background: #008080;
+  overflow: hidden;
+  padding-bottom: 28px;
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  height: calc(100vh - 36px);
+  align-content: flex-start;
+}

@@ -1,0 +1,71 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+}
+
+.menu {
+  position: fixed;
+  bottom: 28px;
+  left: 0;
+  z-index: 9999;
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  display: flex;
+  min-width: 200px;
+  box-shadow: 2px -2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar {
+  width: 24px;
+  background: linear-gradient(to top, #000080, #1084d0);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 4px;
+}
+
+.sidebarText {
+  color: #c0c0c0;
+  font-weight: bold;
+  font-size: 16px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 1px;
+}
+
+.items {
+  flex: 1;
+  padding: 2px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 11px;
+  text-align: left;
+}
+
+.item:hover {
+  background: #000080;
+  color: #fff;
+}
+
+.itemIcon {
+  font-size: 20px;
+  width: 24px;
+  text-align: center;
+}
+
+.divider {
+  margin: 2px 4px;
+  border: none;
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #fff;
+}

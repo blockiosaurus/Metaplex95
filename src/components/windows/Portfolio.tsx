@@ -1,0 +1,5 @@
+'use client';
+
+export function Portfolio({ windowId, data }: { windowId: string; data?: any }) {
+  return <div style={{ padding: 8 }}>Portfolio - Coming Soon</div>;
+}

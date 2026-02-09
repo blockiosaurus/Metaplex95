@@ -1,3 +1,7 @@
+'use client';
+
+import { Desktop } from '@/components/desktop/Desktop';
+
 export default function Home() {
-  return <div>YeetPlex Loading...</div>;
+  return <Desktop />;
 }

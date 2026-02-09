@@ -1,0 +1,83 @@
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: #c0c0c0;
+  border-top: 1px solid #fff;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  z-index: 9000;
+  gap: 2px;
+}
+
+.startButton {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  font-weight: bold;
+  font-size: 11px;
+  height: 22px;
+  min-width: 54px;
+}
+
+.startLogo {
+  font-size: 16px;
+}
+
+.startText {
+  font-weight: bold;
+}
+
+.separator {
+  width: 2px;
+  height: 20px;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #fff;
+  margin: 0 2px;
+}
+
+.tasks {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.taskButton {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  padding: 1px 6px;
+  height: 22px;
+  text-align: left;
+}
+
+.active {
+  font-weight: bold;
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px inset #c0c0c0;
+  padding: 1px 6px;
+  height: 22px;
+}
+
+.trayItem {
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.clock {
+  font-size: 11px;
+  min-width: 50px;
+  text-align: center;
+}

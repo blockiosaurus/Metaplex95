@@ -1,0 +1,40 @@
+.boot {
+  position: fixed;
+  inset: 0;
+  background: #000080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  color: #fff;
+}
+
+.content {
+  text-align: center;
+}
+
+.title {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 32px;
+  opacity: 0.8;
+}
+
+.messages {
+  font-size: 12px;
+  margin-bottom: 24px;
+  min-height: 60px;
+}
+
+.messages p {
+  margin: 4px 0;
+}
+
+.progress {
+  width: 300px;
+  margin: 0 auto;
+}
